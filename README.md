@@ -6,6 +6,8 @@ During my PhD at Paris 1 Panthéon-Sorbonne, I worked on one part of that questi
 
 Before that, I was a platform engineer at Skeepers, where I built and maintained Kubernetes infrastructure on AWS, the kind of foundation companies also need to run their own models.
 
+[Personal website](https://abdelkarim-elhajjami.github.io)
+
 ### [Synthline](https://github.com/abdelkarim-elhajjami/synthline)
 
 Generates synthetic data from expert knowledge, so companies can build specialized models of their own.
